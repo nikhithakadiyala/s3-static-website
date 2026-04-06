@@ -1,41 +1,41 @@
-# 🌐 Static Website Hosting using Amazon S3
+#  Static Website Hosting using Amazon S3
 
-## 📌 Project Title
+##  Project Title
 Static Website Hosting using AWS S3
 
 ---
 
-## 👩‍💻 Developed By
+##  Developed By
 **Nikhitha Kadiyala**
 
 ---
 
-## 📖 Project Description
+##  Project Description
 This project demonstrates how to host a static website using Amazon S3.  
 The website is created using HTML and deployed on AWS cloud for public access.
 
 ---
 
-## 🎯 Objective
+##  Objective
 - To understand AWS S3 service  
 - To host a static website using cloud  
 - To make website publicly accessible  
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - HTML  
 - AWS S3  
 - GitHub  
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 - index.html → Main webpage file  
 
 ---
 
-## 🚀 Steps to Deploy Website on AWS S3
+##  Steps to Deploy Website on AWS S3
 
 ### 1. Create S3 Bucket
 - Login to AWS Console  
@@ -86,31 +86,23 @@ The website is created using HTML and deployed on AWS cloud for public access.
 
 ---
 
-## 🎥 Project Demo (YouTube)
+## Project Demo (YouTube)
 Watch the full explanation here:  
 👉 https://youtu.be/Tj610m5cb0s
 
 ---
 
-## 🌍 Live Website
+## Live Website
 (Add your S3 website URL here)
 
 ---
 
-## 📌 Result
+## Result
 The static website was successfully hosted on AWS S3 and is accessible publicly through a URL.
 
 ---
 
-## 💡 Conclusion
+## Conclusion
 This project helped in understanding cloud deployment using AWS S3 and gave hands-on experience in hosting static websites.
-
----
-
-## ⭐ Future Improvements
-- Add CSS for better design  
-- Add multiple pages  
-- Use custom domain with Route 53  
-- Enable HTTPS using CloudFront  
 
 ---
